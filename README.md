@@ -6,6 +6,8 @@
 
 Reduce regular vertical bands without blurring the whole image. The node estimates a repeating brightness offset from nearby columns at the same position in each stripe cycle. It subtracts that offset equally from RGB channels. No additional models or downloads are required.
 
+**1.0.1** — Registry cover and icon. Image processing is unchanged.
+
 ## Install
 
 Run `comfy node install seedvr2-destripe` once available on the Registry, or clone this repository into `ComfyUI/custom_nodes`. Restart ComfyUI and search for **SeedVR2 Destripe (Zoltar358)** under **Zoltar358 → Image**. Install only one copy.

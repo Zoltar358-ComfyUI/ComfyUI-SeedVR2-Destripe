@@ -1,5 +1,6 @@
 """Local phase-averaged correction for vertical SeedVR2 artifacts."""
 import torch.nn.functional as F
+__version__ = "1.0.1"
 import torch
 
 
