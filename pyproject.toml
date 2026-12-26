@@ -1,0 +1,14 @@
+[project]
+name = "seedvr2-destripe"
+version = "1.0.0"
+description = "Reduce periodic vertical stripes after SeedVR2 upscaling with local brightness correction and optional warm-color masking."
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+[project.urls]
+Repository = "https://github.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe"
+Documentation = "https://github.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe#readme"
+"Bug Tracker" = "https://github.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe/issues"
+[tool.comfy]
+PublisherId = "zoltar358-comfyui"
+DisplayName = "SeedVR2 Destripe"
