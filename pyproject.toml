@@ -12,3 +12,4 @@ Documentation = "https://github.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe#r
 [tool.comfy]
 PublisherId = "zoltar358-comfyui"
 DisplayName = "SeedVR2 Destripe"
+Banner = "https://raw.githubusercontent.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe/main/assets/cover.png"

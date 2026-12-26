@@ -1,4 +1,8 @@
-# SeedVR2 Destripe · v1.0.0
+# SeedVR2 Destripe
+
+![SeedVR2 Destripe — vertical stripe correction for ComfyUI](assets/cover.png)
+
+[![Latest release](https://img.shields.io/github/v/release/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe?label=latest&color=46ddbe)](https://github.com/Zoltar358-ComfyUI/ComfyUI-SeedVR2-Destripe/releases/latest)
 
 Reduce regular vertical bands without blurring the whole image. The node estimates a repeating brightness offset from nearby columns at the same position in each stripe cycle. It subtracts that offset equally from RGB channels. No additional models or downloads are required.
 
